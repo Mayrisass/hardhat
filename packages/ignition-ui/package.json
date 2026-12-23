@@ -54,7 +54,7 @@
     "svg-pan-zoom": "^3.6.1",
     "tsx": "^4.19.3",
     "typescript": "~6.0.3",
-    "vite": "^5.0.0",
+    "vite": "^6.4.6",
     "vite-plugin-singlefile": "^2.0.1"
   }
 }
