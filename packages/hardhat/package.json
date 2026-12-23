@@ -99,16 +99,16 @@
     "@nomicfoundation/hardhat-zod-utils": "workspace:^3.0.5",
     "@nomicfoundation/solidity-analyzer": "^0.1.1",
     "@sentry/core": "^9.4.0",
-    "adm-zip": "^0.4.16",
+    "adm-zip": "^0.6.1",
     "chokidar": "^4.0.3",
     "enquirer": "^2.3.0",
     "ethereum-cryptography": "^2.2.1",
     "micro-eth-signer": "^0.14.0",
     "p-map": "^7.0.2",
     "resolve.exports": "^2.0.3",
-    "semver": "^7.6.3",
+    "semver": "^7.8.6",
     "tsx": "^4.19.3",
-    "ws": "^8.18.0",
-    "zod": "^3.23.8"
+    "ws": "^8.23.0",
+    "zod": "^4.6.6"
   }
 }

@@ -54,13 +54,13 @@
     "rimraf": "^5.0.5",
     "tsx": "^4.19.3",
     "typescript": "~6.0.3",
-    "zod": "^3.23.8"
+    "zod": "^4.6.6"
   },
   "dependencies": {
     "@nomicfoundation/hardhat-errors": "workspace:^3.0.13",
     "@nomicfoundation/hardhat-utils": "workspace:^4.1.2"
   },
   "peerDependencies": {
-    "zod": "^3.23.8"
+    "zod": "^4.6.6"
   }
 }
