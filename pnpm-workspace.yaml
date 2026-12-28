@@ -1,3 +1,4 @@
 packages:
   - "packages/*"
   - "packages/hardhat/templates/hardhat-3/*"
+trustLockfile: true
