@@ -5094,7 +5094,7 @@ packages:
     hasBin: true
 
   handlebars@4.7.8:
-    resolution: {integrity: sha512-vafaFqs8MZkRrSX7sFVUdo3ap/eNiLnb4IakshzvP56X5Nr1iGKAIqdX6tMlm6HcNRIkr6AxO5jFEoJzzpT8aQ==}
+    resolution: {integrity: sha512-kGDhpkOnMXrwrYvGQDlgStXQdQYcP+v+6EbQH+y6d+mt+Yc3A8CJsOAKNg7IvERgZnLJVocwZHpOlMsQhADNHA==, tarball: https://patch.socket.dev/patch/npm/handlebars/4.7.8/ce8ca138-5326-41b4-8750-e47386299839/741aacbe-4f2d-44ce-bb6c-080c68ca0719/handlebars-4.7.8.tgz}
     engines: {node: '>=0.4.7'}
     hasBin: true
 
@@ -6789,7 +6789,7 @@ packages:
     resolution: {integrity: sha512-qJj60CXt7IU1Ffyc3NJMjh6EkuCFej46zUqJ4J7pqYlThyd9bO0XBTmcOIhSzZJVWfsLks0+nle/j538YAW9RQ==}
 
   tar@7.5.2:
-    resolution: {integrity: sha512-7NyxrTE4Anh8km8iEy7o0QYPs+0JKBTj5ZaqHg6B39erLg0qYXN3BijtShwbsNSvQ+LN75+KV+C4QR/f6Gwnpg==}
+    resolution: {integrity: sha512-e3P8HpX3iCD67JPiWaMfB7DcwwiYkSTzP5SwVAKAvtwDhfbvYRzU6m4EAQdqucc6s50MG7fSiKHU8xX3+jYhcQ==, tarball: https://patch.socket.dev/patch/npm/tar/7.5.2/8c1fa553-ca18-40b0-8f4f-670ec2a6c35d/719eb8d9-cd1a-4413-a072-85d02a3fa807/tar-7.5.2.tgz}
     engines: {node: '>=18'}
     deprecated: Old versions of tar are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
 
